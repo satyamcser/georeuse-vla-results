@@ -15,8 +15,8 @@ Course: AI.70300 Systems and Applications of Artificial Intelligence and Machine
 
 ## Results at a glance (OpenVLA-OFT 7B + VLA-Cache, LIBERO-Spatial)
 
-| | |
-| --- | --- |
+| Value | Meaning |
+| :---: | --- |
 | **62–100%** | of VLA-Cache's reused head-camera tokens are geometry-unsafe after a 3 cm to 20 cm camera shift (0% without a shift) |
 | **+12.6 ms** | GeoReuse vs VLA-Cache per query, live (loaded host) |
 | **−3.3 ms** | VLA-Cache vs full inference: all the room there was |
